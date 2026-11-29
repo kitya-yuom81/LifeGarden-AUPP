@@ -1,0 +1,106 @@
+<!doctype html>
+
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta content="width=device-width, initial-scale=1.0" name="viewport" />
+    <title>Contact | LifeGarden</title>
+    <link href="style.css" rel="stylesheet" />
+    <link href="assets/sprout.svg" rel="icon" type="image/svg+xml" />
+  </head>
+  <body>
+    <header>
+      <div class="container navigation">
+        <a class="brand" href="index.html"
+          ><img
+            alt=""
+            height="40"
+            src="assets/sprout.svg"
+            width="40"
+          />LifeGarden</a
+        >
+        <nav aria-label="Main navigation">
+          <a href="index.html"> Home </a>
+          <a href="garden.html"> My Garden </a>
+          <a href="guide.html"> Habit Guide </a>
+          <a aria-current="page" href="contact.html"> Contact </a>
+        </nav>
+      </div>
+    </header>
+    <main class="container">
+      <section class="intro">
+        <p class="eyebrow">We value your ideas</p>
+        <h1>Help our garden grow.</h1>
+        <p>Share feedback or suggest a habit for LifeGarden.</p>
+      </section>
+      <div class="contact-grid">
+        <section class="panel contact">
+          <h2>Feedback form</h2>
+          <p>
+            This demonstration form validates inputs in your browser but does
+            not send or save information.
+          </p>
+          <form action="contact.html" method="get">
+            <fieldset>
+              <legend>Your details</legend>
+              <label for="name"> Name </label>
+              <input autocomplete="name" id="name" required="" type="text" />
+              <label for="email"> Email </label>
+              <input autocomplete="email" id="email" required="" type="email" />
+            </fieldset>
+            <fieldset>
+              <legend>Your feedback</legend>
+              <label for="topic"> Topic </label>
+              <select id="topic" required="">
+                <option value="">Choose a topic</option>
+                <option>Habit suggestion</option>
+                <option>Website feedback</option>
+                <option>Other</option>
+              </select>
+              <label for="message"> Message </label>
+              <textarea id="message" required="" rows="5"></textarea>
+            </fieldset>
+            <button type="submit">Validate feedback</button>
+          </form>
+        </section>
+        <aside class="panel">
+          <img
+            alt="Watering can in a greenhouse"
+            src="assets/watering-can.jpg"
+          />
+          <h2>Ideas help us grow</h2>
+          <p>
+            Tell us which habits you would like to see or how the website could
+            be clearer.
+          </p>
+          <h3>Project team</h3>
+          <p>Growth Coders · INFO 250</p>
+          <a href="guide.html"> Explore habit ideas </a>
+        </aside>
+      </div>
+    </main>
+    <footer>
+      <div class="container footer">
+        <div class="footer-brand">
+          <a class="brand" href="index.html"
+            ><img
+              alt=""
+              height="40"
+              src="assets/sprout.svg"
+              width="40"
+            />LifeGarden</a
+          >
+          <p>Habit tracking that grows on you.</p>
+        </div>
+        <nav aria-label="Footer navigation">
+          <a href="index.html">Home</a><a href="garden.html">My Garden</a
+          ><a href="guide.html">Habit Guide</a
+          ><a href="contact.html">Contact</a>
+        </nav>
+        <p class="footer-credit">
+          Student project, American University of Phnom Penh, 2026.
+        </p>
+      </div>
+    </footer>
+  </body>
+</html>
